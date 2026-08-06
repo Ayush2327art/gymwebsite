@@ -1,0 +1,6 @@
+{
+  "name": "Aura Gym & Fitness Studio",
+  "description": "Modern gym and fitness website with energizing blue accents, class scheduling, membership comparison, interactive workout calculator, trainer booking, and 1-day pass generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
